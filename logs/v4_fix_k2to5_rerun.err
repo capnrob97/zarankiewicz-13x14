@@ -1,0 +1,5 @@
+[k=5] level 2: 56 states (26.3s)
+[k=5] level 2->3: kept_j 45 emitted 133372 unique 762 dupes 132610 min_ones 29 max_ones 42 file_bytes 178312 peak_mem_mb 3 (0.5s)
+[k=5] level 3->4: kept_j 647 emitted 285411 unique 3744 dupes 281667 min_ones 39 max_ones 45 file_bytes 883588 peak_mem_mb 5 (0.8s)
+[k=5] level 4->5: kept_j 2319 emitted 1061555 unique 37206 dupes 1024349 min_ones 49 max_ones 56 file_bytes 8855032 peak_mem_mb 32 (2.0s)
+exit=0

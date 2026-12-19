@@ -1,0 +1,6 @@
+verified levels/k12.dat: sha256 ok, grids=1, loaded=1, kept(sum>=114)=1
+[k=13] loaded level 12: 1 states (0.0s)
+PROOF level 12: all 1 kept grids (sum>=114) were loaded and extended (1 == 1)
+saved levels/k13.dat grids=0 sha256=df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119 (read-only + backup)
+[k=13] level 12->13: kept_j 1 emitted 0 unique 0 dupes 0 min_ones 0 max_ones 0 file_bytes 4 peak_mem_mb 3 (0.0s)
+exit=0

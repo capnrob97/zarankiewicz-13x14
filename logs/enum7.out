@@ -1,0 +1,5 @@
+[k=7] level 2: 50 states (26.0s)
+[k=7] level 2->3: emitted 136619 unique 846 dupes 135773 (0.5s)
+[k=7] level 3->4: emitted 551306 unique 6977 dupes 544329 (1.5s)
+[k=7] level 4->5: emitted 5470062 unique 169913 dupes 5300149 (10.7s)
+[k=7] level 5->6: emitted 94851324 unique 5703199 dupes 89148125 (285.7s)

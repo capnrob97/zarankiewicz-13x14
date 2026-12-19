@@ -1,0 +1,4 @@
+[k=7] level 2: 56 states (26.4s)
+[k=7] level 2->3: kept_j 45 emitted 133372 unique 762 dupes 132610 (0.6s)
+[k=7] level 3->4: kept_j 647 emitted 1687330 unique 21714 dupes 1665616 (5.6s)
+[k=7] level 4->5: kept_j 17569 emitted 40899118 unique 1208328 dupes 39690790 (101.7s)

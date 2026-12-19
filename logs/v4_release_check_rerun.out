@@ -1,0 +1,53 @@
+== command: ./build.sh && mkdir -p levels backup && ./enum_good_v4 13 (clean copy of release_v4, manifest.txt removed from workdir) ==
+== wall time ==
+k=13 classes=0 max_ones=0 min_ones=0 T(k)=123 time=45.1s peak_mem_mb=421
+== stderr (proofs + saves) ==
+saved levels/k02.dat grids=56 sha256=fa6c41bbec16ff2491fd38afba1cca4c0867baab090e2ad48f3a1df29727ca1f (read-only + backup)
+PROOF level 2: all 45 kept grids (sum>=20) were loaded and extended (45 == 45)
+saved levels/k03.dat grids=762 sha256=8fe339638d696488d5e5a0bbabfb57d0ef9bb22a1314fc7cd8da49f7eb47401e (read-only + backup)
+[k=13] level 2->3: kept_j 45 emitted 133372 unique 762 dupes 132610 min_ones 29 max_ones 42 file_bytes 178312 peak_mem_mb 3 (0.6s)
+PROOF level 3: all 647 kept grids (sum>=30) were loaded and extended (647 == 647)
+saved levels/k04.dat grids=3744 sha256=7736d434cde9a0da96d5ad64e48398d55ca36f52d3c40eb35aae83baa8ac6292 (read-only + backup)
+[k=13] level 3->4: kept_j 647 emitted 285411 unique 3744 dupes 281667 min_ones 39 max_ones 45 file_bytes 883588 peak_mem_mb 5 (0.8s)
+PROOF level 4: all 2319 kept grids (sum>=40) were loaded and extended (2319 == 2319)
+saved levels/k05.dat grids=37206 sha256=13b2b4dfb5043fbfff6c9c5c21bf18d7b083ed24c8ec4bd6d064efd45f5ed245 (read-only + backup)
+[k=13] level 4->5: kept_j 2319 emitted 1061555 unique 37206 dupes 1024349 min_ones 49 max_ones 56 file_bytes 8855032 peak_mem_mb 32 (2.1s)
+PROOF level 5: all 15442 kept grids (sum>=50) were loaded and extended (15442 == 15442)
+saved levels/k06.dat grids=147401 sha256=5771105df92b06a03ac4174043e021a8775583e457bddee1af2da3cd467b7333 (read-only + backup)
+[k=13] level 5->6: kept_j 15442 emitted 2288076 unique 147401 dupes 2140675 min_ones 59 max_ones 63 file_bytes 35376244 peak_mem_mb 134 (3.2s)
+PROOF level 6: all 24334 kept grids (sum>=60) were loaded and extended (24334 == 24334)
+saved levels/k07.dat grids=146766 sha256=8802376424ab6a5437821af0d831fdc060a029a35b81079b5c1b397f5fbb8b39 (read-only + backup)
+[k=13] level 6->7: kept_j 24334 emitted 822582 unique 146766 dupes 675816 min_ones 69 max_ones 72 file_bytes 35517376 peak_mem_mb 218 (1.5s)
+PROOF level 7: all 146766 kept grids (sum>=69) were loaded and extended (146766 == 146766)
+saved levels/k08.dat grids=291046 sha256=7735fe817b956b08586272fc811cb28582526352d1b5d4a6e6331a33a9de42e1 (read-only + backup)
+[k=13] level 7->8: kept_j 146766 emitted 1143151 unique 291046 dupes 852105 min_ones 78 max_ones 80 file_bytes 71015228 peak_mem_mb 410 (4.1s)
+PROOF level 8: all 291046 kept grids (sum>=78) were loaded and extended (291046 == 291046)
+saved levels/k09.dat grids=84892 sha256=a838ceb3a177623c0d2db568de6524658d124d16b5642c57a75fa08af7ca1f1a (read-only + backup)
+[k=13] level 8->9: kept_j 291046 emitted 341459 unique 84892 dupes 256567 min_ones 87 max_ones 88 file_bytes 20883436 peak_mem_mb 421 (5.1s)
+PROOF level 9: all 84892 kept grids (sum>=87) were loaded and extended (84892 == 84892)
+saved levels/k10.dat grids=6201 sha256=590967e104523ff76d747bfb6b27b93ddca29bf1a1e274bad82345d94ae21dd3 (read-only + backup)
+[k=13] level 9->10: kept_j 84892 emitted 29573 unique 6201 dupes 23372 min_ones 96 max_ones 97 file_bytes 1537852 peak_mem_mb 421 (1.4s)
+PROOF level 10: all 6201 kept grids (sum>=96) were loaded and extended (6201 == 6201)
+saved levels/k11.dat grids=2 sha256=04e7cd38cc975df2e77e0857f1241aea404502efef8ee571328721881567c4fb (read-only + backup)
+[k=13] level 10->11: kept_j 6201 emitted 8 unique 2 dupes 6 min_ones 105 max_ones 105 file_bytes 504 peak_mem_mb 421 (0.1s)
+PROOF level 11: all 2 kept grids (sum>=105) were loaded and extended (2 == 2)
+saved levels/k12.dat grids=1 sha256=f8569c7b1865614f68fd8d6dd60e48ab3ad15737495d2801a062502024a74b4b (read-only + backup)
+[k=13] level 11->12: kept_j 2 emitted 1 unique 1 dupes 0 min_ones 114 max_ones 114 file_bytes 256 peak_mem_mb 421 (0.0s)
+PROOF level 12: all 1 kept grids (sum>=114) were loaded and extended (1 == 1)
+saved levels/k13.dat grids=0 sha256=df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119 (read-only + backup)
+[k=13] level 12->13: kept_j 1 emitted 0 unique 0 dupes 0 min_ones 0 max_ones 0 file_bytes 4 peak_mem_mb 421 (0.0s)
+run_rc=0
+== sha256 comparison: reproduced levels vs release manifest ==
+MATCH levels/k02.dat sha256=fa6c41bbec16ff2491fd38afba1cca4c0867baab090e2ad48f3a1df29727ca1f
+MATCH levels/k03.dat sha256=8fe339638d696488d5e5a0bbabfb57d0ef9bb22a1314fc7cd8da49f7eb47401e
+MATCH levels/k04.dat sha256=7736d434cde9a0da96d5ad64e48398d55ca36f52d3c40eb35aae83baa8ac6292
+MATCH levels/k05.dat sha256=13b2b4dfb5043fbfff6c9c5c21bf18d7b083ed24c8ec4bd6d064efd45f5ed245
+MATCH levels/k06.dat sha256=5771105df92b06a03ac4174043e021a8775583e457bddee1af2da3cd467b7333
+MATCH levels/k07.dat sha256=8802376424ab6a5437821af0d831fdc060a029a35b81079b5c1b397f5fbb8b39
+MATCH levels/k08.dat sha256=7735fe817b956b08586272fc811cb28582526352d1b5d4a6e6331a33a9de42e1
+MATCH levels/k09.dat sha256=a838ceb3a177623c0d2db568de6524658d124d16b5642c57a75fa08af7ca1f1a
+MATCH levels/k10.dat sha256=590967e104523ff76d747bfb6b27b93ddca29bf1a1e274bad82345d94ae21dd3
+MATCH levels/k11.dat sha256=04e7cd38cc975df2e77e0857f1241aea404502efef8ee571328721881567c4fb
+MATCH levels/k12.dat sha256=f8569c7b1865614f68fd8d6dd60e48ab3ad15737495d2801a062502024a74b4b
+MATCH levels/k13.dat sha256=df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119
+ALL_MATCH

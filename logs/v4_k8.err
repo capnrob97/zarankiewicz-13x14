@@ -1,0 +1,6 @@
+verified levels/k07.dat: sha256 ok, grids=146766, loaded=146766, kept(sum>=69)=146766
+[k=8] loaded level 7: 146766 states (0.3s)
+PROOF level 7: all 146766 kept grids (sum>=69) were loaded and extended (146766 == 146766)
+saved levels/k08.dat grids=291046 sha256=7735fe817b956b08586272fc811cb28582526352d1b5d4a6e6331a33a9de42e1 (read-only + backup)
+[k=8] level 7->8: kept_j 146766 emitted 1143151 unique 291046 dupes 852105 min_ones 78 max_ones 80 file_bytes 71015228 peak_mem_mb 301 (4.1s)
+exit=0
